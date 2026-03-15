@@ -1,0 +1,4 @@
+{"status":"ok"}
+{"predict":154.55}
+{"predict":198.22}
+{"predict":121.30}

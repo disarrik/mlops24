@@ -1,0 +1,9 @@
+services:
+  mlapp:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./mlapp/model:/app/mlapp/model:ro
+    environment:
+      - PYTHONUNBUFFERED=1
